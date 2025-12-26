@@ -1,0 +1,306 @@
+.div1{
+    height: 900px;
+    width: 100%;
+    background-color: orange;
+}
+
+.div2{
+    height: 90px;
+    width: 95%;
+    background-color: aqua;
+    margin-left: 30px;
+    margin-top: 65px;
+    position: absolute;
+}
+
+.per{
+    font-size: 84px;
+    color: yellow;
+    text-align: center;
+    margin-top: -6px;
+    font-family: monospace;
+}
+
+.div3{
+    height: 700px;
+    width: 700px;
+    background-color: #0cea20;
+    border-radius: 406px;
+    margin-left: 174px;
+    margin-top: 200px;
+    position: absolute;
+}
+
+.div3:hover{
+    background-color: green;
+    cursor: pointer;
+}
+
+
+.div4{
+    height: 345px;
+    width: 367px;
+    background-color: aqua;
+    position: absolute;
+    border-top-right-radius: 390px;
+    margin-left: 333px;
+    margin-top: 0px;
+}
+
+.div4:hover{
+    background-color: rgb(0, 195, 255);
+    cursor: pointer;
+}
+
+
+.div5{
+    height: 18px;
+    width: 367px;
+    background-color: yellow;
+    border-top-right-radius: 3px;
+    margin-top: 327px;  
+}
+
+.div5:hover{
+    background-color: rgb(255, 200, 0);
+    cursor: pointer;
+}
+
+
+.div6{
+    height: 100px;
+    width: 235px;
+    position: absolute;
+    margin-top: 145px;
+    margin-left: 83px;
+}
+
+.NITROGEN{
+    position: absolute;
+    text-align: center;
+    font-size: 44px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 20px;
+    color: #ffffffff;
+}
+
+.div7{
+    height: 100px;
+    width: 235px;
+    position: absolute;
+    margin-top: 145px;
+    margin-left: 37px;  
+}
+
+.OXYGEN{
+    position: absolute;
+    text-align: center;
+    font-size: 44px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 47px;
+    color: #ffffffff; 
+}
+
+.div8{
+    height: 210px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 18deg;
+    margin-left: 382px;
+    position: absolute;
+    margin-top: -193px;
+}
+
+.div9{
+    height: 49px;
+    width: 122px;
+    position: absolute;
+    margin-top: -49px;
+    margin-left: -51px;
+}
+
+.ARGON{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff; 
+}
+
+.div10{
+    height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 40deg;
+    margin-left: 447px;
+    position: absolute;
+    margin-top: -254px;
+}
+
+.div11{
+    height: 49px;
+    width: 172px;
+    position: absolute;
+    margin-top: -49px;
+    margin-left: -75px;
+    rotate: -39deg;
+}
+
+.XENON{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff;  
+}
+
+.div12{
+    height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 57deg;
+    margin-left: 477px;
+    position: absolute;
+    margin-top: -219px;
+}
+
+.div13{
+    height: 49px;
+    width: 172px;
+    position: absolute;
+    margin-top: -81px;
+    margin-left: -75px;
+    rotate: -56deg;
+}
+
+.NEON{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff;  
+}
+
+.div14{
+    height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 75deg;
+    margin-left: 491px;
+    position: absolute;
+    margin-top: -178px  
+}
+
+.div15{
+    height: 49px;
+    width: 172px;
+    position: absolute;
+    margin-top: -81px;
+    margin-left: -75px;
+    rotate: -73deg;
+}
+
+.HYDROGEN{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff; 
+}
+
+.div16{
+    height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 95deg;
+    margin-left: 495px;
+    position: absolute;
+    margin-top: -127px;
+}
+
+.div17{
+    height: 49px;
+    width: 172px;
+    position: absolute;
+    margin-top: -96px;
+    margin-left: -82px;
+    rotate: -89deg;
+}
+
+.HELIUM{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff; 
+}
+
+.div18{
+   height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 111deg;
+    margin-left: 485px;
+    position: absolute;
+    margin-top: -86px;
+}
+
+.div19{
+    height: 49px;
+    width: 172px;
+    position: absolute;
+    margin-top: -74px;
+    margin-left: -99px;
+    rotate: -102deg;
+}
+
+.KRYPTON{
+    position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff;
+}
+
+.div20{
+    height: 296px;
+    width: 2px;
+    background-color: #000000;
+    rotate: 127deg;
+    margin-left: 465px;
+    position: absolute;
+    margin-top: -50px;
+}
+
+.div21{
+   height: 49px;
+    width: 217px;
+    position: absolute;
+    margin-top: -72px;
+    margin-left: -123px;
+    rotate: -124deg; 
+}
+
+.CARBON{
+   position: absolute;
+    text-align: center;
+    font-size: 22px;
+    margin: auto;
+    font-family: monospace;
+    padding-left: 31px;
+    color: #ffffffff; 
+}
